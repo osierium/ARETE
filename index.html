@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>ARETE</title>
+    <!-- collegamento css bootstraps -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+          crossorigin="anonymous">
+
+
+    <!-- collegamento pagina css -->
+    <link rel="stylesheet"
+          href="style.css">
+</head>
+
+<body>
+
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html"
+               class="navbar-brand">ARETE</a>
+            <ul class="navbar-nav flex-row gap-4">
+                <li class="nav-item">
+                    <a class="nav-link"
+                       href="Explore.html">Explore</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link"
+                       href="Favorites.html">Favorites</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link"
+                       href="MyPlan.html">My Plan</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>What are you training today?</h1>
+
+                <input type="search"
+                       id="searchInput"
+                       class="form-control"
+                       placeholder="Search exercises or equipment"
+                       aria-label="Search exercises or equipment">
+
+            </div>
+        </section>
+        <section class="exercise-browser">
+            <div class="container">
+                <div class="category-selector">
+                    <button type="button"
+                            id="muscleGroupsBtn"
+                            class="btn">
+                        Muscle Groups
+                    </button>
+                    <button type="button"
+                            id="equipmentBtn"
+                            class="btn">
+                        Equipment
+                    </button>
+                </div>
+                <div class="muscle-groups">
+                    <button type="button"
+                            class="muscle-group">
+                        <img src="img/back.png"
+                             alt="back muscles">
+                        <span>
+                            Back
+                        </span>
+                    </button>
+
+                    <button type="button"
+                            class="muscle-group">
+                        <img src="img/legs.png"
+                             alt="legs muscles">
+                        <span>
+                            Legs
+                        </span>
+                    </button>
+
+                    <button type="button"
+                            class="muscle-group">
+                        <img src="img/arms.png"
+                             alt="arms muscles">
+                        <span>
+                            Arms
+                        </span>
+                    </button>
+
+                    <button type="button"
+                            class="muscle-group">
+                        <img src="img/chest.png"
+                             alt="chest muscles">
+                        <span>
+                            Chest
+                        </span>
+                    </button>
+
+                    <button type="button"
+                            class="muscle-group">
+                        <img src="img/shoulders.png"
+                             alt="shoulders muscles">
+                        <span>
+                            Shoulders
+                        </span>
+                    </button>
+
+                    <button type="button"
+                            class="muscle-group">
+                        <img src="img/glutes.png"
+                             alt="">
+                        <span>
+                            Glutes
+                        </span>
+                    </button>
+
+                </div>
+            </div>
+        </section>
+        <section class="exercises">
+            <div class="container">
+                <h2 class="exercise-title">Back Exercise</h2>
+                <div class="row">
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <article class="exercise-card">
+
+                            <img src=""
+                                 alt="">
+
+                            <h3>Lat Pulldown</h3>
+
+                            <p>Lat Pulldown Machine</p>
+
+                            <button type="button"
+                                    class="favorite-btn">
+                                Favorite
+                            </button>
+
+                            <!-- manca video -->
+
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <article class="exercise-card">
+
+                            <img src=""
+                                 alt="">
+
+                            <h3>Seated Row</h3>
+
+                            <p>Seated Row Machine</p>
+
+                            <button type="button"
+                                    class="favorite-btn">
+                                Favorite
+                            </button>
+
+                            <!-- manca video -->
+
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <article class="exercise-card">
+
+                            <img src=""
+                                 alt="">
+
+                            <h3>Dumbbell Row</h3>
+
+                            <p>Dumbbell and Bench</p>
+
+                            <button type="button"
+                                    class="favorite-btn">
+                                Favorite
+                            </button>
+
+                            <!-- manca video -->
+
+                        </article>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- collegamento con il foglio di javascript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
